@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-11",
+  "report": "D:/AI-Data/Projects/ChatGPT/AI产品/docs/14-小红书需求证据与岗位Skill方向-2026-11-11.md",
+  "repository": "D:/AI-Data/Projects/ChatGPT/AI产品",
+  "branch": "codex/product-operations-plan",
+  "remoteConfigured": false,
+  "sourceCount": 7,
+  "uniqueSources": 7,
+  "localLinksChecked": 3,
+  "candidatesChecked": 8,
+  "checks": "JSON parse, source URL format, unique count, candidate coverage, local link existence, UTF-8 replacement-character check",
+  "cloudArtifact": null,
+  "businessValidation": "pending",
+  "localOutputs": [
+    "docs/14-小红书需求证据与岗位Skill方向-2026-11-11.md",
+    "evidence/feedback-research-2026-11-11/source-ledger.json",
+    "evidence/feedback-research-2026-11-11/research-verification.json"
+  ]
+}

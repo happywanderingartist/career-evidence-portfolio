@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-11",
+  "skill": "customer-research",
+  "version": "2.0.8",
+  "repository": "coreyhaines31/marketingskills",
+  "commit": "9d6d7ce8d18eb155dc2f9762435f097e60cdad7c",
+  "path": "D:/AI-Data/Codex/skills/customer-research",
+  "license": "MIT",
+  "sourceBlobMatches": true,
+  "sourceBlob": "bc9f4aadd0431da8a718bc3b69c619950949a94b",
+  "structuralValidation": "passed",
+  "validationRuntime": "Python UTF-8 mode with existing isolated PyYAML",
+  "businessValidation": "pending",
+  "existingLast30days": "diagnose entry ran successfully; source availability is a configuration check"
+}

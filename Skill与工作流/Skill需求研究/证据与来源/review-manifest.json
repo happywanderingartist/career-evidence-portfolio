@@ -1,0 +1,262 @@
+{
+  "research_date": "2026-11-11",
+  "purpose": "单卖点演示视频与宣传图Skill的开源参考",
+  "repositories": [
+    {
+      "repository": "alchaincyf/huashu-motion",
+      "url": "https://github.com/alchaincyf/huashu-motion",
+      "maintainer": "alchaincyf",
+      "stars": 2633,
+      "archived": false,
+      "default_branch": "main",
+      "last_push": "2026-11-10T00:15:11Z",
+      "reviewed_commit": "0272906902c33c796a81637545905ea7f2b81c5a",
+      "commit_date": "2026-11-10T00:15:09Z",
+      "commit_message": "ci: publish to npm from a version tag (trusted publishing, no stored token)",
+      "github_license_metadata": "MIT",
+      "license_files": [
+        "LICENSE",
+        "examples/showcase/assets/fonts/LICENSES.md",
+        "examples/showcase/vendor/GSAP-LICENSE.html",
+        "examples/showcase/vendor/GSAP-LICENSE.txt",
+        "examples/showcase/vendor/art-motion/LICENSE",
+        "examples/voice-demo/assets/fonts/LICENSES.md",
+        "examples/voice-demo/vendor/GSAP-LICENSE.html",
+        "examples/voice-demo/vendor/GSAP-LICENSE.txt",
+        "fonts/LICENSES.md",
+        "runtime/clip/LICENSE",
+        "runtime/three/LICENSE",
+        "templates/blank/assets/fonts/LICENSES.md",
+        "templates/blank/vendor/GSAP-LICENSE.html",
+        "templates/blank/vendor/GSAP-LICENSE.txt"
+      ],
+      "checks_present": [
+        "cli/lib/check.js",
+        "runtime/clip/test",
+        "runtime/clip/test/cues.test.js",
+        "test",
+        "test/audio.test.js",
+        "test/beats.test.js",
+        "test/browser.test.js",
+        "test/capture.test.js",
+        "test/cdp.test.js",
+        "test/check.test.js",
+        "test/composer.test.js",
+        "test/engine.test.js",
+        "test/export.test.js",
+        "test/fixture-film.js",
+        "test/fork.test.js",
+        "test/frames.test.js",
+        "test/fx.test.js",
+        "test/grab.test.js",
+        "test/learn.test.js",
+        "test/motion-tools.test.js",
+        "test/music.test.js",
+        "test/package.test.js",
+        "test/project.test.js",
+        "test/render.test.js",
+        "test/samples.test.js",
+        "test/setup.mjs",
+        "test/share.test.js",
+        "test/sound.test.js",
+        "test/space.test.js",
+        "test/still.test.js",
+        "test/templates-3d.test.js",
+        "test/voice.test.js"
+      ],
+      "readme_reviewed": true,
+      "installation_status": "not installed in this review",
+      "runtime_tests": "not executed"
+    },
+    {
+      "repository": "op7418/guizang-product-video-skill",
+      "url": "https://github.com/op7418/guizang-product-video-skill",
+      "maintainer": "op7418",
+      "stars": 932,
+      "archived": false,
+      "default_branch": "main",
+      "last_push": "2026-10-09T13:47:28Z",
+      "reviewed_commit": "18842e0f49a9eb2b8c00cc065ec37b314e235aaa",
+      "commit_date": "2026-10-09T13:47:28Z",
+      "commit_message": "Merge pull request #7 from op7418/extras/news-video",
+      "github_license_metadata": "AGPL-3.0",
+      "license_files": [
+        "LICENSE",
+        "assets/fallback/LICENSE.CodePilot",
+        "assets/starter/LICENSE"
+      ],
+      "checks_present": [
+        "scripts/check_delivery.py",
+        "scripts/check_environment.py",
+        "tests",
+        "tests/integration.mjs",
+        "tests/test_regressions.py"
+      ],
+      "readme_reviewed": true,
+      "installation_status": "not installed in this review",
+      "runtime_tests": "not executed"
+    },
+    {
+      "repository": "op7418/guizang-social-card-skill",
+      "url": "https://github.com/op7418/guizang-social-card-skill",
+      "maintainer": "op7418",
+      "stars": 8069,
+      "archived": false,
+      "default_branch": "main",
+      "last_push": "2026-10-30T12:48:55Z",
+      "reviewed_commit": "64d02d435fb092d3b403455a875e842fc8f29b8b",
+      "commit_date": "2026-10-30T11:40:22Z",
+      "commit_message": "Sync design system: --accent-on-text, accent-ink checked against paper-2; subset-font loaded only when embedding",
+      "github_license_metadata": "AGPL-3.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "checks_present": [
+        "references/qa-checklist.md",
+        "scripts/check-skill-docs.mjs",
+        "validate-social-deck.mjs"
+      ],
+      "readme_reviewed": true,
+      "installation_status": "not installed in this review",
+      "runtime_tests": "not executed"
+    },
+    {
+      "repository": "op7418/guizang-material-illustration",
+      "url": "https://github.com/op7418/guizang-material-illustration",
+      "maintainer": "op7418",
+      "stars": 1249,
+      "archived": false,
+      "default_branch": "main",
+      "last_push": "2026-07-07T18:13:06Z",
+      "reviewed_commit": "cf26e194ce075cd205329abab29cc71fda3e78b2",
+      "commit_date": "2026-07-07T18:12:54Z",
+      "commit_message": "docs: adjust readme cover placement",
+      "github_license_metadata": null,
+      "license_files": [],
+      "checks_present": [
+        "references/qa-checklist.md"
+      ],
+      "readme_reviewed": true,
+      "installation_status": "not installed in this review",
+      "runtime_tests": "not executed"
+    },
+    {
+      "repository": "alchaincyf/huashu-design",
+      "url": "https://github.com/alchaincyf/huashu-design",
+      "maintainer": "alchaincyf",
+      "stars": 29219,
+      "archived": false,
+      "default_branch": "master",
+      "last_push": "2026-11-10T00:16:14Z",
+      "reviewed_commit": "e8d1148a80d5a281d4247cffe320add3df017928",
+      "commit_date": "2026-11-10T00:15:18Z",
+      "commit_message": "release: v3.3.0，打磨环与稳妥轨道，强模型放手、轻量模型有轨道",
+      "github_license_metadata": "MIT",
+      "license_files": [
+        "LICENSE",
+        "assets/style-specimens/xhs/_kit/stickers/LICENSE.md"
+      ],
+      "checks_present": [
+        "scripts/design_lint.py",
+        "scripts/tests",
+        "scripts/tests/fixtures",
+        "scripts/tests/fixtures/assets",
+        "scripts/tests/fixtures/assets/logo.png",
+        "scripts/tests/fixtures/lint_broken.html",
+        "scripts/tests/fixtures/lint_clean.html",
+        "scripts/tests/fixtures/lint_offline.html",
+        "scripts/tests/fixtures/lint_reskin.html",
+        "scripts/tests/fixtures/lint_slop.html",
+        "scripts/tests/fixtures/lint_tricky_bad.html",
+        "scripts/tests/fixtures/lint_tricky_ok.html",
+        "scripts/tests/fixtures/mixed_text.html",
+        "scripts/tests/fixtures/xhs_bad.html",
+        "scripts/tests/fixtures/xhs_ok.html",
+        "scripts/tests/test_compare_failures.py",
+        "scripts/tests/test_design_lint.py",
+        "scripts/tests/test_polish.py",
+        "scripts/tests/test_pptx_from_rendered.py",
+        "scripts/tests/test_pptx_svg_index.py",
+        "scripts/tests/test_xhs_render.py",
+        "test-prompts.json"
+      ],
+      "readme_reviewed": true,
+      "installation_status": "not installed in this review",
+      "runtime_tests": "not executed"
+    },
+    {
+      "repository": "op7418/Seedance-Product-Video",
+      "url": "https://github.com/op7418/Seedance-Product-Video",
+      "maintainer": "op7418",
+      "stars": 155,
+      "archived": false,
+      "default_branch": "main",
+      "last_push": "2026-04-13T14:27:50Z",
+      "reviewed_commit": "dbd123a47f7b1621dd46a3ad4690687361b40a0c",
+      "commit_date": "2026-04-13T14:27:48Z",
+      "commit_message": "refactor: denser timeline with 6 stages, 5 transitions, inline voiceover",
+      "github_license_metadata": null,
+      "license_note": "README declares MIT; no standalone LICENSE in reviewed tree",
+      "readme_reviewed": true,
+      "installation_status": "not installed in this review",
+      "runtime_tests": "not executed"
+    }
+  ],
+  "code_files_examined": [
+    "alchaincyf/huashu-motion/skills/huashu-motion/SKILL.md",
+    "alchaincyf/huashu-motion/package.json",
+    "alchaincyf/huashu-motion/test/export.test.js",
+    "alchaincyf/huashu-motion/.github/workflows/publish.yml",
+    "op7418/guizang-product-video-skill/SKILL.md",
+    "op7418/guizang-product-video-skill/tests/test_regressions.py",
+    "op7418/guizang-product-video-skill/scripts/check_environment.py",
+    "op7418/guizang-product-video-skill/scripts/mix_audio.py",
+    "op7418/guizang-social-card-skill/SKILL.md",
+    "op7418/guizang-social-card-skill/scripts/render.mjs",
+    "op7418/guizang-social-card-skill/validate-social-deck.mjs",
+    "op7418/guizang-social-card-skill/references/qa-checklist.md",
+    "alchaincyf/huashu-design/scripts/tests/test_xhs_render.py",
+    "alchaincyf/huashu-design/package.json"
+  ],
+  "issue_review": [
+    {
+      "url": "https://github.com/alchaincyf/huashu-motion/issues/3",
+      "status": "open when reviewed",
+      "scope": "Report concerns v0.3.1 on Windows, current v0.4.0 not executed"
+    },
+    {
+      "url": "https://github.com/alchaincyf/huashu-motion/issues/4",
+      "status": "open when reviewed",
+      "scope": "Windows cleanup and CDP timeout report; current behavior not reproduced"
+    },
+    {
+      "url": "https://github.com/op7418/guizang-product-video-skill/issues/5",
+      "status": "open when reviewed",
+      "scope": "Current main mixing code has explicit -t output cap on lines 113-115, issue text alone does not establish current failure"
+    },
+    {
+      "url": "https://github.com/op7418/guizang-product-video-skill/pull/2",
+      "status": "open when reviewed",
+      "scope": "Windows encoding compatibility proposal, unmerged code not treated as current behavior"
+    }
+  ],
+  "limitations": [
+    "Stars and recent commits are context, not proof of output quality or maintenance guarantees.",
+    "README examples and performance claims are author-reported.",
+    "Only listed files and repository metadata were reviewed.",
+    "No installation, dependencies download, model calls, rendering, or visual/audio acceptance was performed."
+  ],
+  "delivery_validation": {
+    "date": "2026-11-11",
+    "repository": "D:/AI-Data/Projects/ChatGPT/AI产品",
+    "branch": "codex/product-operations-plan",
+    "remote_configured": false,
+    "unique_repositories": 6,
+    "pinned_commits_format": "passed",
+    "source_url_format_checks": 21,
+    "local_manifest_link": "exists",
+    "heading_spacing": "passed after correction",
+    "cloud_artifact": null,
+    "runtime_validation": "pending"
+  }
+}

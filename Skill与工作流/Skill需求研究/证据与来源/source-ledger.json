@@ -1,0 +1,125 @@
+{
+  "research_date": "2026-11-11",
+  "scope": "岗位任务与窄场景Skill机会，公开发帖属于定性探索",
+  "collection_method": "用户指定的桌面小红书PWA，通过当前登录会话打开原帖及可见评论",
+  "source_count": 7,
+  "sources": [
+    {
+      "id": "XHS01",
+      "title": "新媒体运营吐槽",
+      "author": "归尘.",
+      "display_date": "07-01",
+      "year_verified": false,
+      "url": "https://www.xiaohongshu.com/explore/6a4484df000000001603f8ca?xsec_token=ABdxDjSeS1hCM0lyz_Zd7YK0kzT_45hvU7Mn8TkqtVcDs=&xsec_source=pc_search&m_source=pwa&source=web_explore_feed",
+      "observation": "正文及部分评论",
+      "evidence_type": "从业者自述及同帖回复",
+      "finding": "作者反复制作相似内容，面临竞争、流量与获客压力。评论出现B2B硬广内容重复、缺少愿意出镜人员的情境。",
+      "inference": "内容创新候选应提供产品相关的表达机制和可执行素材方案。",
+      "limits": "未确认发帖者身份和业务数据。同一讨论中的回复不等于独立行业样本。人员资源和产品竞争力也会影响结果。",
+      "next_check": "取得近期三条实际内容及修改记录，回放创意被否决、制作受阻和效果不佳的不同原因。"
+    },
+    {
+      "id": "XHS02",
+      "title": "在大厂做了7年社群运营 有什么问题想问我？",
+      "author": "tina早日不上班",
+      "display_date": "2025-11-23",
+      "year_verified": true,
+      "url": "https://www.xiaohongshu.com/search_result/692306e8000000001f007a8a?xsec_token=ABzztVfwjKGvOuvc3iuUN3OG77uFSjh7aJUimGcW2kHIA=&xsec_source=pc_search",
+      "observation": "正文及部分评论",
+      "evidence_type": "问答帖及从业者评论",
+      "finding": "知识付费社群运营者反馈互动和转化偏低。购物App银发社群运营者描述互动主要是晒单。讨论区还涉及UGC社区和聊天群的运营差别。",
+      "inference": "可进一步研究围绕群用途设计一个低门槛参与任务。",
+      "limits": "作者履历与评论者身份未独立验证。缺少实际群任务、用户分层和转化口径。没有采用帖内经验百分比。",
+      "next_check": "选择一种业务和一种群，查看三次既有互动任务的参与路径与流失位置。"
+    },
+    {
+      "id": "XHS03",
+      "title": "活动执行的尽头难道是",
+      "author": "Emanon",
+      "display_date": "10-22",
+      "year_verified": false,
+      "url": "https://www.xiaohongshu.com/search_result/6ada190200000000240394c9?xsec_token=ABh8jO7DQmgLYtSUCl62GI_2PatIUiNJNSO6txsMoZe-Q=&xsec_source=pc_search",
+      "observation": "正文及部分评论",
+      "evidence_type": "个人工作经历",
+      "finding": "描述与品牌、艺人合作中的执行压力和应急经验积累。",
+      "inference": "仅作为活动执行情境背景。",
+      "limits": "没有足够具体的重复任务或耗时证据，不能据此确定工具功能。",
+      "next_check": "询问一次具体变更的起因、受影响材料和确认人。"
+    },
+    {
+      "id": "XHS04",
+      "title": "00后月入1w｜活动执行连夜改方案谁懂啊😭",
+      "author": "妮妮活动打工日常",
+      "display_date": "2025-05-28",
+      "year_verified": true,
+      "url": "https://www.xiaohongshu.com/search_result/6836d4e2000000002300d1e6?xsec_token=ABuLK_zmZkkPxIQ9TPJz63ej9ZLFXgm-m3jzCT1RGWXnc=&xsec_source=pc_search",
+      "observation": "正文，评论未完成读取",
+      "evidence_type": "具体任务自述",
+      "finding": "陪客户场勘后，原方案的交通停车、容量、预留空间、舞台及安装尺寸等需要调整，并要向设计方传递照片与现场信息。",
+      "inference": "场勘记录转活动方案改动单，关联受影响的布置、物料与待确认事项。",
+      "limits": "来源较早，单人自述。缺少原方案、最终改动单和真实耗时记录。标题收入与工具需求无关。",
+      "next_check": "用同一次活动的原方案、场勘资料和最终方案，验证是否找出实际修改项及其证据。"
+    },
+    {
+      "id": "XHS05",
+      "title": "近期我关于品牌、公关和传播的思考",
+      "author": "琪本环奈",
+      "display_date": "10-08",
+      "year_verified": false,
+      "url": "https://www.xiaohongshu.com/search_result/6ac767740000000014039a9b?xsec_token=ABfeR6Mmp4trijKguyVat7ncHt01txnUIzQqJ6Wb28qlY=&xsec_source=pc_search",
+      "observation": "观点正文及部分评论",
+      "evidence_type": "观点文章",
+      "finding": "讨论品牌表达空泛、不同受众对同一事实的理解，以及品牌叙事一致性。",
+      "inference": "经批准的产品事实转不同受众口径，并检查事实和承诺是否一致。",
+      "limits": "缺少第一手工作任务和返工案例。只作为方向假设，不视为已证实痛点。",
+      "next_check": "取得一份审批通过的事实材料和一轮实际传播稿修改意见。"
+    },
+    {
+      "id": "XHS06",
+      "title": "怎么才能把需求想全啊",
+      "author": "闲絮",
+      "display_date": "09-03",
+      "year_verified": false,
+      "url": "https://www.xiaohongshu.com/search_result/6a99447d0000000028000bc5?xsec_token=ABT23ANFJfgNATVgxHxKHp46WjXsCuJ2hh3cyQ42tCYA0=&xsec_source=pc_search",
+      "observation": "正文及部分评论",
+      "evidence_type": "问题自述、作者跟评和他人建议",
+      "finding": "作者描述需求遗漏和评审压力，并跟评说明自己及AI反复检查后仍有遗漏。评论涉及历史遗漏清单、项目上下文和grill-me。",
+      "existing_workaround": "自行反复检查并使用AI审查。",
+      "inference": "结合真实项目上下文与历史遗漏，审查一个指定流程的边界和异常。",
+      "limits": "评论中的工具建议没有独立效果验证。需求完整度不能由一次追问保证。",
+      "next_check": "收集已知遗漏、对应流程和实际修复记录，比较普通AI审查与基于历史用例的检查。"
+    },
+    {
+      "id": "XHS07",
+      "title": "求Ai大佬生成场景图",
+      "author": "阿青的青👑",
+      "display_date": "06-04",
+      "year_verified": false,
+      "url": "https://www.xiaohongshu.com/search_result/6a2109ea0000000036033690?xsec_token=ABI7FUAb4_tTVc5inZzxm26qWewvBxSZw4M-trf9OCFxQ=&xsec_source=pc_search",
+      "observation": "正文及部分评论",
+      "evidence_type": "求助、作者跟评和服务回复",
+      "finding": "作者为麻将产品尝试生成场景图，多次尝试后产品仍变形，表示愿意付费。跟评说明使用AI写提示词和尝试两款工具后问题仍存在。",
+      "existing_workaround": "改提示词、用AI生成提示词、尝试不同工具。",
+      "inference": "保留产品主体的场景素材制作与一致性检查。",
+      "limits": "愿意付费的表述不等于实际交易。评论中有推广和未经证实的效果承诺。尚未做模型、素材方法或成本对比。",
+      "next_check": "用同一产品的三种实际构图，检查形状、结构、标识与材质保真度，同时计入人工修正及重试成本。"
+    }
+  ],
+  "ai_search_audit": {
+    "tool": "小红书点点",
+    "uses": 2,
+    "displayed_summary_counts": [
+      80,
+      48
+    ],
+    "verification_result": "追问后未提供可准确匹配的原帖出处，并承认混入课程推广与社工岗位语境。",
+    "treatment": "作为失败的检索线索，不将显示篇数计入已读原帖数，也不计为额外独立证据。"
+  },
+  "limitations": [
+    "本次七篇均来自一个平台，属于目的性选样，不能推算市场频率。",
+    "MM-DD展示日期没有补写年份，不能将这些材料统称为最近30天。",
+    "仅记录可见内容，未声称读取全部评论。",
+    "报告的Skill功能、业务收益和优先级属于研究提案。",
+    "记录采用转述，未保存整篇原文、评论全文或不相关个人信息。"
+  ]
+}
